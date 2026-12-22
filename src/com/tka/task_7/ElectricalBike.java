@@ -30,7 +30,7 @@ public class ElectricalBike extends Bike{
 	}
 	public void showElectricalBikeData() {
 		showBikeData();
-		System.out.println("Battry Capacity:"+getBatteryCapacity());
+		System.out.println("Battery Capacity:"+getBatteryCapacity());
 	}
 	
 	
