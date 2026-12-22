@@ -32,7 +32,7 @@ public class VehicleMain {
 		
 		System.out.println("\n----Electrical Autorikshaw Data----");
 		autorikshaw2.acceptElectricalAutorikshawData();
-		autorikshaw2.acceptElectricalAutorikshawData();
+		autorikshaw2.showElectricalAutorikshawData();
 	}
 
 }
