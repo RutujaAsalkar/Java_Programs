@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class Autorikshaw extends Vehicle{
 	private static Scanner scanner=new Scanner(System.in);
 	private String model;
-	private String passengerCapacity;
+	private int passengerCapacity;
 	
 	
 	public Autorikshaw() {
@@ -25,10 +25,10 @@ public class Autorikshaw extends Vehicle{
 	public void setModel(String model) {
 		this.model = model;
 	}
-	public String getPassengerCapacity() {
+	public int getPassengerCapacity() {
 		return passengerCapacity;
 	}
-	public void setPassengerCapacity(String passengerCapacity) {
+	public void setPassengerCapacity(int passengerCapacity) {
 		this.passengerCapacity = passengerCapacity;
 	}
 	public void acceptAutorikshawData() {
@@ -37,7 +37,7 @@ public class Autorikshaw extends Vehicle{
 		setModel(scanner.next());
 		
 		System.out.println("Enter Passenger capacity:");
-		setPassengerCapacity(scanner.next());
+		setPassengerCapacity(scanner.nextInt());
 	}
 	public void showAutorikshawData() {
 		showVehicleData();
